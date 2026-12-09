@@ -136,14 +136,14 @@ Contributed to a cybersecurity engineering project focused on collecting, valida
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Feddinan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Vishal's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Feddinan&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img src="https://streak-stats.demolab.com?user=Feddinan&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="75%" />
 
-  <br />
+  <br/><br/>
 
-  <img src="https://streak-stats.demolab.com?user=Feddinan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  ![Profile Views](https://komarev.com/ghpvc/?username=Feddinan&color=blueviolet&style=flat-square)
 
 </div>
+
 
 ---
 
